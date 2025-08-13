@@ -308,6 +308,7 @@ img {
 
 /* قسم المميزات */
 .features-section {
+  padding: 80px 0;
   background-color: var(--white);
   border-bottom: var(--border-thick);
 }
@@ -318,7 +319,7 @@ img {
   text-align: center;
   position: relative;
   display: inline-block;
-  padding: 0 2rem;
+  padding: 0.2rem 2rem;
   margin-left: auto;
   margin-right: auto;
 }
@@ -634,6 +635,7 @@ img {
     transition: all 0.3s ease;
     opacity: 0.7;
     transform: scale(0.95);
+    height: 240px;
 }
 
 .testimonial-card.active {
@@ -790,8 +792,15 @@ img {
 }
 
 .price span {
-    font-size: 18px;
+    font-size: 24px; /* زيادة حجم جنيه */
     font-weight: normal;
+}
+
+.old-price {
+    font-size: 18px;
+    color: #777;
+    text-decoration: line-through;
+    margin-bottom: 10px;
 }
 
 .features-list {
@@ -1004,7 +1013,7 @@ img {
   }
   
   .hero-title-en{
-    font-size: 4rem;
+    font-size: 3rem;
   }
   
   .hero-title-ar {
